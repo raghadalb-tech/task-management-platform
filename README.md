@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="logo-transparent-1024.png" width="110" alt="Workspace logo">
+<img src="IMG_1809.jpeg" width="110" alt="Workspace logo">
 
 # Workspace
 
@@ -30,7 +30,7 @@ A work-management platform used by a company team. I owned its requirements, per
 
 ---
 
-![Kanban board](carousel-01.jpg)
+![Kanban board](IMG_1797.jpeg)
 
 ## In one minute (for everyone)
 
@@ -56,7 +56,7 @@ Teams lose time when work lives in chats, spreadsheets and memory. People ask "w
 | Accidental deletion | Soft delete everywhere, a recycle bin, restore and scheduled purge |
 | Arabic teams stuck with LTR tools | Native right-to-left layout, Arabic typography, and an English version of the same screens |
 
-![Dashboard](carousel-02.jpg)
+![Dashboard](IMG_1798.jpeg)
 
 ## Features
 
@@ -75,11 +75,11 @@ Teams lose time when work lives in chats, spreadsheets and memory. People ask "w
 
 | Task detail | Calendar |
 |---|---|
-| ![Task detail](carousel-04.jpg) | ![Calendar](carousel-05.jpg) |
+| ![Task detail](IMG_1800.jpeg) | ![Calendar](IMG_1801.jpeg) |
 
 | Chat | Sign in |
 |---|---|
-| ![Chat](carousel-03.jpg) | ![Sign in](carousel-06.jpg) |
+| ![Chat](IMG_1799.jpeg) | ![Sign in](IMG_1802.jpeg) |
 
 ## Design
 
@@ -92,13 +92,13 @@ A warm, calm visual identity built for long working days: cream and blush surfac
 
 | Light and dark | Dark mode |
 |---|---|
-| ![Dashboard dark](carousel-07.jpg) | ![Kanban dark](carousel-08.jpg) |
+| ![Dashboard dark](IMG_1803.jpeg) | ![Kanban dark](IMG_1804.jpeg) |
 
 ### Arabic (RTL)
 
 | Dashboard | Kanban | Chat |
 |---|---|---|
-| ![Dashboard AR](carousel-10.jpg) | ![Kanban AR](carousel-11.jpg) | ![Chat AR](carousel-12.jpg) |
+| ![Dashboard AR](IMG_1806.jpeg) | ![Kanban AR](IMG_1807.jpeg) | ![Chat AR](IMG_1808.jpeg) |
 
 ## Architecture
 
