@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="IMG_1809.jpeg" width="110" alt="Workspace logo">
+<img src="IMG_1784.png" width="110" alt="Workspace logo">
 
 # Workspace
 
